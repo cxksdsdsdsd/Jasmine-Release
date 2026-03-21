@@ -1,1 +1,1 @@
-null
+供jasmine自动更新使用
